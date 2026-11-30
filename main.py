@@ -1,7 +1,8 @@
 import harga
 import diskon
 import pembayaran
-#Arga Baik
+#Arga Baik Banget
+# Haii Nama Saya Arga, Saya Seorang Mahasiswa Di Universitas Bina Sarana Informatika, Saya Sangat Senang Bisa Membantu Anda Dalam Membuat Program Kasir Kantin Kampus Ini. Semoga Program Ini Bisa Membantu Anda Dalam Mengelola Transaksi Di Kantin Kampus Anda. Terima Kasih.
 def tampilkan_menu():
     print("=== KASIR KANTIN KAMPUS ===")
     print("1. Nasi Goreng - Rp 15000")
