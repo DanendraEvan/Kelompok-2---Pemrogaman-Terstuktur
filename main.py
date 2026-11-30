@@ -2,6 +2,8 @@ import harga
 import diskon
 import pembayaran
 
+# Fungsi untuk menampilkan menu makanan dan minuman
+
 def tampilkan_menu():
     print("=== KASIR KANTIN KAMPUS ===")
     print("1. Nasi Goreng - Rp 15000")
