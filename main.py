@@ -1,7 +1,7 @@
 import harga
 import diskon
 import pembayaran
-
+#Arga Baik
 def tampilkan_menu():
     print("=== KASIR KANTIN KAMPUS ===")
     print("1. Nasi Goreng - Rp 15000")
