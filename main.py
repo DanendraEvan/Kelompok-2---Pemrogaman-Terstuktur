@@ -3,7 +3,6 @@ import diskon
 import pembayaran
 
 def tampilkan_menu():
-    print("=== KASIR KANTIN KAMPUS ===")
     print("1. Nasi Goreng - Rp 15000")
     print("2. Mie Ayam - Rp 12000")
     print("3. Es Teh - Rp 5000")
@@ -39,4 +38,9 @@ def menu():
         kurang = tagihan - uang
         print(f"Pembayaran gagal, uang kurang Rp {kurang}")
 
-menu()
+def main():
+    print("=== KASIR KANTIN KAMPUS ===")
+    menu()
+
+if __name__ == "__main__":
+    main()
